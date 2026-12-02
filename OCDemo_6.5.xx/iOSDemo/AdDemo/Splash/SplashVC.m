@@ -23,7 +23,7 @@
 @implementation SplashVC
 
 //广告位ID
-#define SplashPlacementID @"b67f4ab43d2fe1"
+#define SplashPlacementID @"b69a29e91701b3"
 
 // Custom adapter test ID
 //#define SplashPlacementID @"b687deabac7988"

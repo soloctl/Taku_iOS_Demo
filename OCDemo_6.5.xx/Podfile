@@ -1,7 +1,14 @@
-#建议使用github源，pod install前请检查终端代理网络是否通畅(可能需要通过代码给终端设置代理，否则终端不会走代理服务，具体请检查您的代理服务流量变化)，如遇失败可尝试使用pod install --repo-update命令
-source 'https://github.com/CocoaPods/Specs.git'
+# CDN avoids cloning the full Specs git repo.
+source 'https://cdn.cocoapods.org/'
 
 platform :ios, '13.0'
+
+# Taku Core / SDM CN adapter / SDM SDK / ConfigAdapter / DebugUI are SPM products
+# on the iOSDemo target (exact versions in project Package.resolved).
+# Baidu / MS / KuaiShou / GDT have no public SPM packages; keeping their pods would
+# re-pull AnyThinkiOS via CocoaPods and conflict with SPM. Dropped for SDM SPM repro.
+# CustomAdapter (MS) sources are excluded from the target for the same reason.
+# See https://help.takuad.com/docs/scahWyej and https://help.takuad.com/docs/xkWVMl0v
 
 post_install do |installer|
   installer.generated_projects.each do |project|
@@ -15,30 +22,10 @@ end
 
 target 'iOSDemo' do
   use_frameworks!
-  
-    #Taku SDK
-    pod 'AnyThinkiOS','6.5.82'
-    #Anythink Kuying Adx SDK(necessary)
-    pod 'AnyThinkMediationAdxSmartdigimktCNAdapter','6.5.80.2.1'
-    pod 'AnyThinkMediationConfigAdapter','6.5.82'
-    
-    #Baidu--4.80 SDK,podfile文件顶部增加 source 'https://github.com/CocoaPods/Specs.git'
-    pod 'AnyThinkMediationBaiduAdapter','10.051.2.3'
-    pod 'AnyThinkMediationMSAdapter','3.0.14.0.2.0'
-    pod 'AnyThinkMediationKuaiShouAdapter','5.5.10.1.2.1'
-    pod 'AnyThinkMediationGDTAdapter','4.16.05.2.0'
- 
-    pod 'AnyThinkDebugUISDK','1.0.8'
- 
-  #第三方数据统计SDK
-#  pod 'AppsFlyerFramework'
-#  pod 'Adjust'
-#  pod 'FirebaseAnalytics'
- 
-  # Demo UI依赖的第三库
+
+  # Demo UI dependencies only
   pod 'Masonry'
   pod 'SDWebImage'
   pod 'MJRefresh'
   pod 'SVProgressHUD'
-   
 end

@@ -1,0 +1,51 @@
+{
+  "originHash" : "92adc9a275e9583122e4d7c81509ba8867a52460ea75e7804f55f440cd7d8275",
+  "pins" : [
+    {
+      "identity" : "anythinkdebuguisdk_spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/taku-packages/AnyThinkDebugUISDK_SPM.git",
+      "state" : {
+        "revision" : "05742445a1d57185f924fbe30be164aa14053d86",
+        "version" : "1.1.1"
+      }
+    },
+    {
+      "identity" : "anythinkios_spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/taku-packages/AnyThinkiOS_SPM.git",
+      "state" : {
+        "revision" : "7b5dbdde02a09a007221206b291a2344f0f48074",
+        "version" : "6.5.94"
+      }
+    },
+    {
+      "identity" : "anythinkmediationadxsmartdigimktcnadapter_spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/taku-packages/AnyThinkMediationAdxSmartdigimktCNAdapter_SPM.git",
+      "state" : {
+        "revision" : "555a52970b51e52b9ad892d6f115a392311a4ccb",
+        "version" : "60591.2.10"
+      }
+    },
+    {
+      "identity" : "anythinkmediationconfigadapter_spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/taku-packages/AnyThinkMediationConfigAdapter_SPM.git",
+      "state" : {
+        "revision" : "1fb95fc6ec2594d591251b84edf1eb1d7e4889a4",
+        "version" : "10.0.0"
+      }
+    },
+    {
+      "identity" : "kuyingsdk_spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/kuying-ads/kuyingSDK_Spm.git",
+      "state" : {
+        "revision" : "974909faf53b3f8fb97069a8a1b404f05aa00f40",
+        "version" : "6.5.91"
+      }
+    }
+  ],
+  "version" : 3
+}

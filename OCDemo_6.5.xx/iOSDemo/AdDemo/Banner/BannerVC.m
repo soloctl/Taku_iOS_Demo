@@ -19,7 +19,7 @@
 @implementation BannerVC
 
 //广告位ID
-#define BannerPlacementID @"b680a1e7874fce"
+#define BannerPlacementID @"b69a29e91701b3"
 
 // Custom adapter test ID
 //#define BannerPlacementID @"b687f2eed9d370"

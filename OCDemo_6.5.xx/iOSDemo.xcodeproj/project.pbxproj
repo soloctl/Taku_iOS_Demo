@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1A9D0DA19E07D1C2A36160F4 /* AnyThinkiOS in Frameworks */ = {isa = PBXBuildFile; productRef = D96E78502D71A8C51319054E /* AnyThinkiOS */; };
+		49CA8596B1459F95A49995CA /* SmartdigimktCNSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 113CED6AD8C8C1D73A3BCAAA /* SmartdigimktCNSDK */; };
 		89255F812D2ADF5E00995FDE /* HomeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 89255F7F2D2ADF5E00995FDE /* HomeViewController.m */; };
 		89255FB82D2AE22700995FDE /* NaviBarView.m in Sources */ = {isa = PBXBuildFile; fileRef = 89255FB72D2AE22700995FDE /* NaviBarView.m */; };
 		89255FBC2D2AE4A500995FDE /* LocalizationManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 89255FBB2D2AE4A500995FDE /* LocalizationManager.m */; };
@@ -24,22 +26,11 @@
 		899E18AA2D2D78B3005394C9 /* NormalNavBar.m in Sources */ = {isa = PBXBuildFile; fileRef = 899E18A92D2D78B3005394C9 /* NormalNavBar.m */; };
 		899E18AD2D2D798B005394C9 /* WildClickButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 899E18AC2D2D798B005394C9 /* WildClickButton.m */; };
 		899E18B12D2D7E9F005394C9 /* RewardedVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 899E18B02D2D7E9F005394C9 /* RewardedVC.m */; };
+		94CB6E77474B63976F36EA29 /* AnyThinkMediationConfigAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = A90F22DC36E1CBBE500D4175 /* AnyThinkMediationConfigAdapter */; };
+		A5E51F1FF9EE7B8FC1F65A06 /* AnyThinkMediationAdxSmartdigimktCNAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = F9B545D1B4192F571B28242E /* AnyThinkMediationAdxSmartdigimktCNAdapter */; };
 		BF66CFFFBC3B1865E0193678 /* Pods_iOSDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 53C344E9E97195C3DC2AB982 /* Pods_iOSDemo.framework */; };
 		CA2715B12D8C02540079E0A0 /* BaseNavigationController.m in Sources */ = {isa = PBXBuildFile; fileRef = CA2715B02D8C02540079E0A0 /* BaseNavigationController.m */; };
 		CA2715B72D912A6E0079E0A0 /* BaseTabBarController.m in Sources */ = {isa = PBXBuildFile; fileRef = CA2715B62D912A6E0079E0A0 /* BaseTabBarController.m */; };
-		CA3003DB2E82B61A00182736 /* DemoCustomSplashAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003D62E82B61A00182736 /* DemoCustomSplashAdapter.m */; };
-		CA3003DC2E82B61A00182736 /* DemoCustomNativeDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003CC2E82B61A00182736 /* DemoCustomNativeDelegate.m */; };
-		CA3003DD2E82B61A00182736 /* DemoCustomInitAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003C22E82B61A00182736 /* DemoCustomInitAdapter.m */; };
-		CA3003DE2E82B61A00182736 /* DemoCustomBannerDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003BC2E82B61A00182736 /* DemoCustomBannerDelegate.m */; };
-		CA3003DF2E82B61A00182736 /* DemoCustomInterstitialAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003C52E82B61A00182736 /* DemoCustomInterstitialAdapter.m */; };
-		CA3003E02E82B61A00182736 /* DemoCustomBaseAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003C02E82B61A00182736 /* DemoCustomBaseAdapter.m */; };
-		CA3003E12E82B61A00182736 /* DemoCustomSplashDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003D82E82B61A00182736 /* DemoCustomSplashDelegate.m */; };
-		CA3003E22E82B61A00182736 /* DemoCustomRewardVideoAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003D12E82B61A00182736 /* DemoCustomRewardVideoAdapter.m */; };
-		CA3003E32E82B61A00182736 /* DemoCustomBannerAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003BA2E82B61A00182736 /* DemoCustomBannerAdapter.m */; };
-		CA3003E42E82B61A00182736 /* DemoCustomNativeAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003CA2E82B61A00182736 /* DemoCustomNativeAdapter.m */; };
-		CA3003E52E82B61A00182736 /* DemoCustomNativeObject.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003CE2E82B61A00182736 /* DemoCustomNativeObject.m */; };
-		CA3003E62E82B61A00182736 /* DemoCustomInterstitialDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003C72E82B61A00182736 /* DemoCustomInterstitialDelegate.m */; };
-		CA3003E72E82B61A00182736 /* DemoCustomRewardVideoDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3003D32E82B61A00182736 /* DemoCustomRewardVideoDelegate.m */; };
 		CA3CCEA02D3B9C5200A8BC7F /* LaunchLoadingView.m in Sources */ = {isa = PBXBuildFile; fileRef = CA3CCE9F2D3B9C5200A8BC7F /* LaunchLoadingView.m */; };
 		CA47064C2D5C8471003E7AD6 /* SDKGlobalConfigTool.m in Sources */ = {isa = PBXBuildFile; fileRef = CA47064B2D5C8471003E7AD6 /* SDKGlobalConfigTool.m */; };
 		CA4706512D5C8C32003E7AD6 /* TestModeTool.m in Sources */ = {isa = PBXBuildFile; fileRef = CA4706502D5C8C32003E7AD6 /* TestModeTool.m */; };
@@ -65,6 +56,7 @@
 		CADFAC772E1E2AF600DD6481 /* BaseNormalBarVC.m in Sources */ = {isa = PBXBuildFile; fileRef = CADFAC712E1E2AF600DD6481 /* BaseNormalBarVC.m */; };
 		CAF8B0832D364FF600F3498E /* file in Resources */ = {isa = PBXBuildFile; fileRef = CAF8B0822D364FF600F3498E /* file */; };
 		CAF8F49F2D3FA7D900C6E7B9 /* DemoOfferAdModel.m in Sources */ = {isa = PBXBuildFile; fileRef = CAF8F49E2D3FA7D900C6E7B9 /* DemoOfferAdModel.m */; };
+		E0CAE03FF4D2DF92970A7952 /* AnyThinkDebugUISDK in Frameworks */ = {isa = PBXBuildFile; productRef = 50A32BFE66A7871A4942FF55 /* AnyThinkDebugUISDK */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -193,6 +185,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				BF66CFFFBC3B1865E0193678 /* Pods_iOSDemo.framework in Frameworks */,
+				1A9D0DA19E07D1C2A36160F4 /* AnyThinkiOS in Frameworks */,
+				A5E51F1FF9EE7B8FC1F65A06 /* AnyThinkMediationAdxSmartdigimktCNAdapter in Frameworks */,
+				49CA8596B1459F95A49995CA /* SmartdigimktCNSDK in Frameworks */,
+				94CB6E77474B63976F36EA29 /* AnyThinkMediationConfigAdapter in Frameworks */,
+				E0CAE03FF4D2DF92970A7952 /* AnyThinkDebugUISDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -654,13 +651,19 @@
 				8972AB6B2D2AD7A300CB5A22 /* Frameworks */,
 				8972AB6C2D2AD7A300CB5A22 /* Resources */,
 				F0EBE5F401492B8921EFD296 /* [CP] Embed Pods Frameworks */,
-				18B3AF525167BCEB9A3A03CE /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = iOSDemo;
+			packageProductDependencies = (
+				D96E78502D71A8C51319054E /* AnyThinkiOS */,
+				F9B545D1B4192F571B28242E /* AnyThinkMediationAdxSmartdigimktCNAdapter */,
+				113CED6AD8C8C1D73A3BCAAA /* SmartdigimktCNSDK */,
+				A90F22DC36E1CBBE500D4175 /* AnyThinkMediationConfigAdapter */,
+				50A32BFE66A7871A4942FF55 /* AnyThinkDebugUISDK */,
+			);
 			productName = TopOniOSDemo;
 			productReference = 8972AB6E2D2AD7A300CB5A22 /* iOSDemo.app */;
 			productType = "com.apple.product-type.application";
@@ -690,6 +693,13 @@
 			);
 			mainGroup = 8972AB652D2AD7A300CB5A22;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				34E2D4294B3E2F99ED575028 /* XCRemoteSwiftPackageReference "AnyThinkiOS_SPM" */,
+				C5783FB53B028787A66AA04A /* XCRemoteSwiftPackageReference "AnyThinkMediationAdxSmartdigimktCNAdapter_SPM" */,
+				3769EE10385466F2EBCA1BEF /* XCRemoteSwiftPackageReference "kuyingSDK_Spm" */,
+				3FF252C0E0F9B00730373DFE /* XCRemoteSwiftPackageReference "AnyThinkMediationConfigAdapter_SPM" */,
+				E672B4C5FEDFD03C5F156476 /* XCRemoteSwiftPackageReference "AnyThinkDebugUISDK_SPM" */,
+			);
 			productRefGroup = 8972AB6F2D2AD7A300CB5A22 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -715,23 +725,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		18B3AF525167BCEB9A3A03CE /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-iOSDemo/Pods-iOSDemo-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-iOSDemo/Pods-iOSDemo-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-iOSDemo/Pods-iOSDemo-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
 		B84D049A255ECFADDE18E18D /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
@@ -762,9 +755,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-iOSDemo/Pods-iOSDemo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-iOSDemo/Pods-iOSDemo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -807,19 +804,6 @@
 				898A0EC12D2C183100EF5B72 /* DemoADFootView.m in Sources */,
 				89255FB82D2AE22700995FDE /* NaviBarView.m in Sources */,
 				899E18A52D2D6F5B005394C9 /* TwoButtonAlertView.m in Sources */,
-				CA3003DB2E82B61A00182736 /* DemoCustomSplashAdapter.m in Sources */,
-				CA3003DC2E82B61A00182736 /* DemoCustomNativeDelegate.m in Sources */,
-				CA3003DD2E82B61A00182736 /* DemoCustomInitAdapter.m in Sources */,
-				CA3003DE2E82B61A00182736 /* DemoCustomBannerDelegate.m in Sources */,
-				CA3003DF2E82B61A00182736 /* DemoCustomInterstitialAdapter.m in Sources */,
-				CA3003E02E82B61A00182736 /* DemoCustomBaseAdapter.m in Sources */,
-				CA3003E12E82B61A00182736 /* DemoCustomSplashDelegate.m in Sources */,
-				CA3003E22E82B61A00182736 /* DemoCustomRewardVideoAdapter.m in Sources */,
-				CA3003E32E82B61A00182736 /* DemoCustomBannerAdapter.m in Sources */,
-				CA3003E42E82B61A00182736 /* DemoCustomNativeAdapter.m in Sources */,
-				CA3003E52E82B61A00182736 /* DemoCustomNativeObject.m in Sources */,
-				CA3003E62E82B61A00182736 /* DemoCustomInterstitialDelegate.m in Sources */,
-				CA3003E72E82B61A00182736 /* DemoCustomRewardVideoDelegate.m in Sources */,
 				CACC65D32D93C95B00958DAE /* AdSDKManager.m in Sources */,
 				CA5AF6192D57601500D48D26 /* FeedTemplateVC.m in Sources */,
 				899E18AA2D2D78B3005394C9 /* NormalNavBar.m in Sources */,
@@ -862,10 +846,11 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = 6YXYV74FF7;
+				DEVELOPMENT_TEAM = 8HXJ335URE;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_PREFIX_HEADER = iOSDemo/PrefixHeader.pch;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -899,6 +884,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.anythink.AnyThinkSDKDemo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OBJC_BRIDGING_HEADER = "iOSDemo/iOSDemo-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -1096,6 +1082,77 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		34E2D4294B3E2F99ED575028 /* XCRemoteSwiftPackageReference "AnyThinkiOS_SPM" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/taku-packages/AnyThinkiOS_SPM.git";
+			requirement = {
+				kind = exactVersion;
+				version = 6.5.94;
+			};
+		};
+		3769EE10385466F2EBCA1BEF /* XCRemoteSwiftPackageReference "kuyingSDK_Spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kuying-ads/kuyingSDK_Spm.git";
+			requirement = {
+				kind = exactVersion;
+				version = 6.5.91;
+			};
+		};
+		3FF252C0E0F9B00730373DFE /* XCRemoteSwiftPackageReference "AnyThinkMediationConfigAdapter_SPM" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/taku-packages/AnyThinkMediationConfigAdapter_SPM.git";
+			requirement = {
+				kind = exactVersion;
+				version = 10.0.0;
+			};
+		};
+		C5783FB53B028787A66AA04A /* XCRemoteSwiftPackageReference "AnyThinkMediationAdxSmartdigimktCNAdapter_SPM" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/taku-packages/AnyThinkMediationAdxSmartdigimktCNAdapter_SPM.git";
+			requirement = {
+				kind = exactVersion;
+				version = 60591.2.10;
+			};
+		};
+		E672B4C5FEDFD03C5F156476 /* XCRemoteSwiftPackageReference "AnyThinkDebugUISDK_SPM" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/taku-packages/AnyThinkDebugUISDK_SPM.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.1.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		113CED6AD8C8C1D73A3BCAAA /* SmartdigimktCNSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3769EE10385466F2EBCA1BEF /* XCRemoteSwiftPackageReference "kuyingSDK_Spm" */;
+			productName = SmartdigimktCNSDK;
+		};
+		50A32BFE66A7871A4942FF55 /* AnyThinkDebugUISDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E672B4C5FEDFD03C5F156476 /* XCRemoteSwiftPackageReference "AnyThinkDebugUISDK_SPM" */;
+			productName = AnyThinkDebugUISDK;
+		};
+		A90F22DC36E1CBBE500D4175 /* AnyThinkMediationConfigAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3FF252C0E0F9B00730373DFE /* XCRemoteSwiftPackageReference "AnyThinkMediationConfigAdapter_SPM" */;
+			productName = AnyThinkMediationConfigAdapter;
+		};
+		D96E78502D71A8C51319054E /* AnyThinkiOS */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 34E2D4294B3E2F99ED575028 /* XCRemoteSwiftPackageReference "AnyThinkiOS_SPM" */;
+			productName = AnyThinkiOS;
+		};
+		F9B545D1B4192F571B28242E /* AnyThinkMediationAdxSmartdigimktCNAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C5783FB53B028787A66AA04A /* XCRemoteSwiftPackageReference "AnyThinkMediationAdxSmartdigimktCNAdapter_SPM" */;
+			productName = AnyThinkMediationAdxSmartdigimktCNAdapter;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8972AB662D2AD7A300CB5A22 /* Project object */;
 }

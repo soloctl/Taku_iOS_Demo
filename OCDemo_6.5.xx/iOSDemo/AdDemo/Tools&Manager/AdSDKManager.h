@@ -12,16 +12,16 @@
 typedef void (^AdManagerInitFinishBlock)(void);
 
 //在后台的应用ID
-#define kTakuAppID  @"a67f4ab312d2be"
+#define kTakuAppID  @"a69a29e3258ba1"
 
 //在后台的应用维度AppKey，或者是账号维度AppKey
-#define kTakuAppKey @"7eae0567827cfe2b22874061763f30c9"
+#define kTakuAppKey @"ad5fd57d6a551f5ff70ec2ac0567f79ce"
 
 //冷启动开屏超时时间
 #define FirstAppOpen_Timeout 8
 
 //冷启动开屏广告位ID
-#define FirstAppOpen_PlacementID @"b67f4ab43d2fe1"
+#define FirstAppOpen_PlacementID @"b69a29e91701b3"
 
 @interface AdSDKManager : NSObject
 
